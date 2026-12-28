@@ -1,18 +1,4 @@
 ###############################################
 # BRAND: Ghazwan_pro
-# UPDATE: 2026-12-28 08:51 AM (BAGHDAD)
+# UPDATE: 2026-12-28 09:51 PM (BAGHDAD)
 ###############################################
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@Viberout-lp.viber.com:443?insecure=1&sni=vk.com&type=tcp&allowInsecure=1&upmbps=10&downmbps=50#Ghazwan_pro
-hysteria2://6aab8efdf13945829ae3699c342be406@Viberout-lp.viber.com:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#Ghazwan_pro
-hysteria2://6aab8efdf13945829ae3699c342be406@Viberout-lp.viber.com:443?security=tls&obfs=salamander&obfs-password=uw9b2qq5rx&insecure=0&sni=fiproxy1.lockdwn.com#Ghazwan_pro
-hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@Viberout-lp.viber.com:443?security=tls&obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3&insecure=0&sni=hy2.aspidnet.xyz#Ghazwan_pro
-hysteria2://user1:aVN6rsjMMHis_sml6kkRb_BWyxxhXbSGsPk51R2zQnY@Viberout-lp.viber.com:443?obfs=gecko&obfs-password=gd30JyKpLwHx7nLenfvr&min_packet_size=512&max_packet_size=1200&bbr_profile=aggressive&security=tls&sni=deltakronecker.loc.cc&alpn=h3&ech_enabled=true&ech_config=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&ech=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&tcp_fast_open=true#Ghazwan_pro
-hysteria2://user1:aVN6rsjMMHis_sml6kkRb_BWyxxhXbSGsPk51R2zQnY@Viberout-lp.viber.com:443?obfs=gecko&obfs-password=gd30JyKpLwHx7nLenfvr&min_packet_size=512&max_packet_size=1200&bbr_profile=aggressive&security=tls&sni=deltakronecker.loc.cc&alpn=h3&ech_enabled=true&ech_config=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&ech=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&tcp_fast_open=true#Ghazwan_pro
-hysteria2://user1:aVN6rsjMMHis_sml6kkRb_BWyxxhXbSGsPk51R2zQnY@Viberout-lp.viber.com:443?obfs=gecko&obfs-password=gd30JyKpLwHx7nLenfvr&min_packet_size=512&max_packet_size=1200&bbr_profile=aggressive&security=tls&sni=deltakronecker.loc.cc&alpn=h3&ech_enabled=true&ech_config=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&ech=AEj+DQBE9AAgACBedOXzdRper0jWo/q92PiPUBJN8A46ipQPf41lbUtLWQAEAAEAAQAVZGVsdGFrcm9uZWNrZXIubG9jLmNjAAA=&tcp_fast_open=true#Ghazwan_pro
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@Viberout-lp.viber.com:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#Ghazwan_pro
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@Viberout-lp.viber.com:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#Ghazwan_pro
-vless://18cf8db1-9f86-43f7-baa0-382efb7f2dfa@Viberout-lp.viber.com:80?path=%2Fvless%2F&security=none&encryption=none&host=3h-unitedstates1.09vpn.com&type=ws#Ghazwan_pro
-vless://8892e34a-339b-4526-b88d-cf68c516231c@Viberout-lp.viber.com:443?security=reality&encryption=none&pbk=Hg_ivwbClYmR-SEHdoGgq4yEk6ltbjS5c4yiQRa4_28&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.nvidia.com&sid=52c723e0fad49689#Ghazwan_pro
-vless://9f6cb107-93db-4b1a-baf8-8b557d9f0921@Viberout-lp.viber.com:443?security=reality&encryption=none&pbk=JU4raPtQVSMnDE7qcak9XI4Eo4DHOfqtT8Gef43uQV8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.asus.com&sid=b79e34c67850ba15#Ghazwan_pro
-vless://dbb78c94-9f87-4d7d-b945-2000b60352fd@Viberout-lp.viber.com:80?path=%2Fvless%2F&security=&encryption=none&type=ws&sni=---%40external_net---%40external_net---%40external_net---%40external_net---%40external_net#Ghazwan_pro
-vless://f5c47e9c-914a-4a91-a81e-a5a77bc10fc1@Viberout-lp.viber.com:80?encryption=none&host=ov-france1.09vpn.com&path=%2Fvless%2F&security=none&type=ws#Ghazwan_pro
